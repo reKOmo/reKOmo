@@ -1,26 +1,14 @@
-# Coding and other DIY
+# Coding and other DIY 🛠️
 
-## Some Show-ff Projects:
+Hi! I'm Bartosz, a CS student from Kraków who likes building stuff: web apps, games, my own
+little engines and frameworks, and a homelab that keeps growing.
 
-### Web Technologies 
----
+## 🌐 Try it live
+**[Uma-ddoc](https://rekomo.github.io/uma-ddoc)**: tracks game content and guesses when it'll release.
+**[Quickpaste](https://quickpaste.rekomo.me)**: a web app and public REST API for quickly sharing
+code and text snippets.
+**[Zybex](https://zybex.rekomo.me)**: the Atari game Zybex, ported to the web.
 
-### Quickpaste [quickpaste.rekomo.me](https://quickpaste.rekomo.me)
-
-Web application and public REST API that allows quick sharing of conde and text snippets.
-
-
-### Zybex [zybex.rekomo.me](https://zybex.rekomo.me)
-Port of the game Zybex to web.
-
-### Pea (WIP)
-A simple web framework for making interactive pages. Inspired by [Alpine.js](https://alpinejs.dev/) and currently still in development.
-
-### C++
----
-
-### Holeon
-A game with self made engine made as a final project for a course.
-
-# ✨ And more in the Pins!
-Also check my public repositories, since there is many projects I can't fit them all here :D
+## ✨ And more in the Pins!
+My favourite projects are pinned below. Check out my public repositories too, there are way too many
+projects to fit them all here :D
